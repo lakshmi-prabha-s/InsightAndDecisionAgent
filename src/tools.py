@@ -1,7 +1,7 @@
 import os
 import matplotlib.pyplot as plt
 from langchain_core.tools import tool
-from langchain_community.vectorstores import Chroma
+from langchain_chroma import Chroma
 from langchain_google_genai import GoogleGenerativeAIEmbeddings
 from src.config import VECTOR_STORE_DIR, EMBEDDING_MODEL, PLOTS_DIR
 
