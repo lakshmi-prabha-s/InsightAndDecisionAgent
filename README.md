@@ -58,12 +58,12 @@ leadership-insight-agent/
 Clone the repository and set up a virtual environment to keep dependencies isolated:
 
 ```bash
-git clone <your-repo-url>
-cd leadership-insight-agent
-python -m venv venv
+git clone https://github.com/lakshmi-prabha-s/InsightAndDecisionAgent.git
+cd InsightAndDecisionAgent
+python3 -m venv venv
 source venv/bin/activate  # On Windows use `venv\Scripts\activate`
 
-# Install dependencies (ensure LangGraph and LangChain are version-pinned)
+# Install dependencies 
 pip install -r requirements.txt
 
 ```
