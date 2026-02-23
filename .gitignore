@@ -1,0 +1,6 @@
+venv/
+*.pyc
+.env
+*.sqlite3
+*.bin
+*.png
